@@ -1,6 +1,7 @@
 Sign up for a debate topic below:
 
 1. The responsibility for mitigating the spread of disinformation lies with individuals, not governments or companies. 
+
 FOR: [put your name here]
 AGAINST: [put your name here]
 
