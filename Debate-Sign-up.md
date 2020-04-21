@@ -24,4 +24,4 @@ AGAINST: [put your name here]
 ### Digital technologies are more likely to minimize racism/sexism/ethnocentrism/existing biases in the world than to amplify them. 
 
 ​	FOR: [put your name here]</br>  
-​	AGAINST: [put your name here]
+​	AGAINST: Korin
