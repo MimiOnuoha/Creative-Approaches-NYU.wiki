@@ -21,7 +21,7 @@ AGAINST: [put your name here]
    FOR: [put your name here]</br>  
    AGAINST: [put your name here]
 
-### Digital algorithms do not amplify racism/sexism/existing biases in the world. They just reflect what already exists.   
+### Digital technologies are more likely to minimize racism/sexism/existing biases in the world than to amplify them. 
 
 ​	FOR: [put your name here]</br>  
 ​	AGAINST: [put your name here]
