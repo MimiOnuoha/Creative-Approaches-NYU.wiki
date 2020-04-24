@@ -2,7 +2,7 @@
 
 ### The responsibility for mitigating the spread of disinformation lies with individuals, not governments or companies. 
 
-FOR: [put your name here]</br>  
+FOR: Andri </br>  
 AGAINST: Sarah
 
 ### When it comes to data, individual privacy and collective security are mutually exclusive.
